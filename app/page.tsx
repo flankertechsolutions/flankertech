@@ -129,7 +129,7 @@ export default function HomePage() {
           <div className="space-y-6 sm:space-y-12">
             <h1 className="font-bold tracking-tighter leading-none text-3xl sm:text-7xl md:text-8xl lg:text-9xl">
               <span className="block text-foreground">FLANKERTECH</span>
-              <span className="block text-muted-foreground">SOLUTION</span>
+              <span className="block text-muted-foreground">SOLUTIONS</span>
             </h1>
 
             <div className="max-w-2xl">
